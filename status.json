@@ -1,28 +1,254 @@
 {
- "updated": "2026-11-30T02:34:56.701673+00:00",
- "receivers": {
-  "vr2bg": {
+ "updated": "2026-11-30T02:54:13.617905+00:00",
+ "receivers": [
+  {
+   "id": "vr2bg",
+   "name": "VR2BG",
+   "loc_zh": "香港",
+   "loc_en": "Hong Kong",
+   "dist_km": 665,
+   "listen_url": "http://vr2bg.proxy.kiwisdr.com:8073/?f=14270usb",
    "online": true,
    "users": 8,
    "users_max": 8
   },
-  "bv7au": {
-   "online": true,
-   "users": 8,
-   "users_max": 8
-  },
-  "jj1lib": {
+  {
+   "id": "feline",
+   "name": "Feline",
+   "loc_zh": "香港",
+   "loc_en": "Hong Kong",
+   "dist_km": 676,
+   "listen_url": "http://felineyogi.ydns.eu:8073/?f=14270usb",
    "online": true,
    "users": 3,
+   "users_max": 7
+  },
+  {
+   "id": "bm2kvv2",
+   "name": "BM2KVV",
+   "loc_zh": "台湾竹北",
+   "loc_en": "Zhubei, Taiwan",
+   "dist_km": 873,
+   "listen_url": "http://jplin53c.proxy.kiwisdr.com:8073/?f=14270usb",
+   "online": true,
+   "users": 7,
    "users_max": 8
   },
-  "vnswl": {
+  {
+   "id": "bv3un",
+   "name": "BV3UN",
+   "loc_zh": "台湾桃园",
+   "loc_en": "Taoyuan, Taiwan",
+   "dist_km": 909,
+   "listen_url": "http://bv3un.ddns.net:8074/?f=14270usb",
+   "online": true,
+   "users": 8,
+   "users_max": 8
+  },
+  {
+   "id": "bm2kvv4",
+   "name": "BM2KVV",
+   "loc_zh": "台湾新北",
+   "loc_en": "New Taipei, Taiwan",
+   "dist_km": 911,
+   "listen_url": "http://jplin53b.proxy.kiwisdr.com:8073/?f=14270usb",
+   "online": true,
+   "users": 6,
+   "users_max": 8
+  },
+  {
+   "id": "bm2kvv3",
+   "name": "BM2KVV",
+   "loc_zh": "台湾九份",
+   "loc_en": "Jiufen, Taiwan",
+   "dist_km": 948,
+   "listen_url": "http://jplin53z.proxy.kiwisdr.com:8073/?f=14270usb",
+   "online": true,
+   "users": 8,
+   "users_max": 8
+  },
+  {
+   "id": "bm7gup",
+   "name": "BM7GUP",
+   "loc_zh": "台湾高雄",
+   "loc_en": "Kaohsiung, Taiwan",
+   "dist_km": 962,
+   "listen_url": "http://bm7gup.ddns.net:8074/?f=14270usb",
+   "online": true,
+   "users": 8,
+   "users_max": 8
+  },
+  {
+   "id": "bv7ya",
+   "name": "BV7YA",
+   "loc_zh": "台湾高雄",
+   "loc_en": "Kaohsiung, Taiwan",
+   "dist_km": 965,
+   "listen_url": "http://bm7gup77.ddns.net:8073/?f=14270usb",
+   "online": true,
+   "users": 8,
+   "users_max": 8
+  },
+  {
+   "id": "bv7au3",
+   "name": "BV7AU-3",
+   "loc_zh": "台湾屏东",
+   "loc_en": "Pingtung, Taiwan",
+   "dist_km": 972,
+   "listen_url": "http://bv7au.ddns.net:8075/?f=14270usb",
+   "online": true,
+   "users": 8,
+   "users_max": 8
+  },
+  {
+   "id": "bv7au",
+   "name": "BV7AU",
+   "loc_zh": "台湾屏东",
+   "loc_en": "Pingtung, Taiwan",
+   "dist_km": 976,
+   "listen_url": "http://bv7au.ddns.net:8073/?f=14270usb",
+   "online": true,
+   "users": 8,
+   "users_max": 8
+  },
+  {
+   "id": "bv7au2",
+   "name": "BV7AU-2",
+   "loc_zh": "台湾屏东",
+   "loc_en": "Pingtung, Taiwan",
+   "dist_km": 976,
+   "listen_url": "http://bv7au.ddns.net:8074/?f=14270usb",
+   "online": true,
+   "users": 7,
+   "users_max": 8
+  },
+  {
+   "id": "vnswl",
+   "name": "VN/SWL",
+   "loc_zh": "越南河内",
+   "loc_en": "Hanoi, Vietnam",
+   "dist_km": 1076,
+   "listen_url": "http://1.54.217.161:8073/?f=14270usb",
    "online": true,
    "users": 1,
    "users_max": 3
   },
-  "utwente": {
+  {
+   "id": "la6lu",
+   "name": "LA6LU",
+   "loc_zh": "泰国七岩",
+   "loc_en": "Cha-Am, Thailand",
+   "dist_km": 2181,
+   "listen_url": "http://la6lukiwisdrth.ddns.net:8073/?f=14270usb",
+   "online": true,
+   "users": 2,
+   "users_max": 8
+  },
+  {
+   "id": "dx6ran",
+   "name": "DX6RAN",
+   "loc_zh": "菲律宾",
+   "loc_en": "Philippines",
+   "dist_km": 2210,
+   "listen_url": "http://rick-kiwi.ddns.net:8073/?f=14270usb",
+   "online": true,
+   "users": 5,
+   "users_max": 7
+  },
+  {
+   "id": "jf0fum",
+   "name": "JF0FUM",
+   "loc_zh": "日本长野",
+   "loc_en": "Nagano, Japan",
+   "dist_km": 2504,
+   "listen_url": "http://jf0fumkiwi.ddns.net:8073/?f=14270usb",
+   "online": true,
+   "users": 4,
+   "users_max": 4
+  },
+  {
+   "id": "jk1lot",
+   "name": "JK1LOT",
+   "loc_zh": "日本东京",
+   "loc_en": "Tokyo, Japan",
+   "dist_km": 2623,
+   "listen_url": "http://jk1lot.ham-radio-op.net:8073/?f=14270usb",
+   "online": true,
+   "users": 0,
+   "users_max": 8
+  },
+  {
+   "id": "jj1lib",
+   "name": "JJ1LIB",
+   "loc_zh": "日本横滨",
+   "loc_en": "Yokohama, Japan",
+   "dist_km": 2636,
+   "listen_url": "http://59.129.216.68:8073/?f=14270usb",
+   "online": true,
+   "users": 4,
+   "users_max": 8
+  },
+  {
+   "id": "yg1aig",
+   "name": "YG1AIG",
+   "loc_zh": "印尼万隆",
+   "loc_en": "Bandung, Indonesia",
+   "dist_km": 3957,
+   "listen_url": "http://ptlen.proxy.kiwisdr.com:8073/?f=14270usb",
+   "online": false
+  },
+  {
+   "id": "vu2cpl",
+   "name": "VU2CPL",
+   "loc_zh": "印度班加罗尔",
+   "loc_en": "Bangalore, India",
+   "dist_km": 4016,
+   "listen_url": "http://103.203.39.165:8073/?f=14270usb",
+   "online": true,
+   "users": 2,
+   "users_max": 20
+  },
+  {
+   "id": "vu24dx",
+   "name": "VU24DX",
+   "loc_zh": "印度科泽科德",
+   "loc_en": "Kozhikode, India",
+   "dist_km": 4296,
+   "listen_url": "http://117.232.163.43:8073/?f=14270usb",
+   "online": true,
+   "users": 8,
+   "users_max": 50
+  },
+  {
+   "id": "vk1cm",
+   "name": "VK1CM",
+   "loc_zh": "澳大利亚堪培拉",
+   "loc_en": "Canberra, Australia",
+   "dist_km": 8026,
+   "listen_url": "http://125.63.23.164:8073/?f=14270usb",
+   "online": true,
+   "users": 8,
+   "users_max": 8
+  },
+  {
+   "id": "vk3tlw",
+   "name": "VK3TLW",
+   "loc_zh": "澳大利亚墨尔本",
+   "loc_en": "Melbourne, Australia",
+   "dist_km": 8077,
+   "listen_url": "http://kiwisdr.vk3tlw.net:8073/?f=14270usb",
+   "online": true,
+   "users": 0,
+   "users_max": 8
+  },
+  {
+   "id": "utwente",
+   "name": "UTwente",
+   "loc_zh": "荷兰恩斯赫德",
+   "loc_en": "Enschede, Netherlands",
+   "dist_km": 8565,
+   "listen_url": "http://websdr.ewi.utwente.nl:8901/?tune=14270usb",
    "online": true
   }
- }
+ ]
 }
