@@ -1,0 +1,44 @@
+name: Receiver Status
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check receivers
+        run: |
+          python3 - <<'PY'
+          import urllib.request, json, datetime
+          receivers = [
+            ("vr2bg", "http://vr2bg.proxy.kiwisdr.com:8073/status"),
+            ("bv7au", "http://bv7au.ddns.net:8073/status"),
+            ("jj1lib", "http://59.129.216.68:8073/status"),
+            ("vnswl", "http://1.54.217.161:8073/status"),
+          ]
+          out = {"updated": datetime.datetime.now(datetime.timezone.utc).isoformat(), "receivers": {}}
+          for rid, url in receivers:
+              try:
+                  txt = urllib.request.urlopen(url, timeout=10).read().decode('utf-8', 'ignore')
+                  kv = dict(l.split('=', 1) for l in txt.splitlines() if '=' in l)
+                  out["receivers"][rid] = {"online": kv.get("offline") == "no", "users": int(kv.get("users", 0)), "users_max": int(kv.get("users_max", 0))}
+              except Exception:
+                  out["receivers"][rid] = {"online": False}
+          try:
+              urllib.request.urlopen("http://websdr.ewi.utwente.nl:8901/", timeout=10)
+              out["receivers"]["utwente"] = {"online": True}
+          except Exception:
+              out["receivers"]["utwente"] = {"online": False}
+          open("status.json", "w").write(json.dumps(out, ensure_ascii=False, indent=1))
+          PY
+      - name: Commit status
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add status.json
+          git diff --cached --quiet || git commit -m "Update receiver status"
+          git push
