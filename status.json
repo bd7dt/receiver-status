@@ -1,1 +1,28 @@
-{"updated":"","receivers":{}}
+{
+ "updated": "2026-11-30T02:34:56.701673+00:00",
+ "receivers": {
+  "vr2bg": {
+   "online": true,
+   "users": 8,
+   "users_max": 8
+  },
+  "bv7au": {
+   "online": true,
+   "users": 8,
+   "users_max": 8
+  },
+  "jj1lib": {
+   "online": true,
+   "users": 3,
+   "users_max": 8
+  },
+  "vnswl": {
+   "online": true,
+   "users": 1,
+   "users_max": 3
+  },
+  "utwente": {
+   "online": true
+  }
+ }
+}
