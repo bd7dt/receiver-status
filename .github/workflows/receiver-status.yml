@@ -13,27 +13,60 @@ jobs:
       - name: Check receivers
         run: |
           python3 - <<'PY'
-          import urllib.request, json, datetime
-          receivers = [
-            ("vr2bg", "http://vr2bg.proxy.kiwisdr.com:8073/status"),
-            ("bv7au", "http://bv7au.ddns.net:8073/status"),
-            ("jj1lib", "http://59.129.216.68:8073/status"),
-            ("vnswl", "http://1.54.217.161:8073/status"),
+          import urllib.request, json, datetime, math, concurrent.futures
+          REF = (28.23, 112.94)
+          POOL = [
+            ("vr2bg","VR2BG","香港","Hong Kong","http://vr2bg.proxy.kiwisdr.com:8073",22.35,114.13,"kiwi"),
+            ("feline","Feline","香港","Hong Kong","http://felineyogi.ydns.eu:8073",22.25,114.134,"kiwi"),
+            ("bv7au","BV7AU","台湾屏东","Pingtung, Taiwan","http://bv7au.ddns.net:8073",22.79,120.58,"kiwi"),
+            ("bv7au2","BV7AU-2","台湾屏东","Pingtung, Taiwan","http://bv7au.ddns.net:8074",22.791,120.581,"kiwi"),
+            ("bv7au3","BV7AU-3","台湾屏东","Pingtung, Taiwan","http://bv7au.ddns.net:8075",22.7943,120.5373,"kiwi"),
+            ("bm2kvv2","BM2KVV","台湾竹北","Zhubei, Taiwan","http://jplin53c.proxy.kiwisdr.com:8073",25.11,121.0,"kiwi"),
+            ("bm2kvv3","BM2KVV","台湾九份","Jiufen, Taiwan","http://jplin53z.proxy.kiwisdr.com:8073",25.106,121.82,"kiwi"),
+            ("bm2kvv4","BM2KVV","台湾新北","New Taipei, Taiwan","http://jplin53b.proxy.kiwisdr.com:8073",25.11,121.42,"kiwi"),
+            ("bm7gup","BM7GUP","台湾高雄","Kaohsiung, Taiwan","http://bm7gup.ddns.net:8074",22.72,120.33,"kiwi"),
+            ("bv3un","BV3UN","台湾桃园","Taoyuan, Taiwan","http://bv3un.ddns.net:8074",25.005928,121.343095,"kiwi"),
+            ("bv7ya","BV7YA","台湾高雄","Kaohsiung, Taiwan","http://bm7gup77.ddns.net:8073",22.639521,120.302525,"kiwi"),
+            ("jj1lib","JJ1LIB","日本横滨","Yokohama, Japan","http://59.129.216.68:8073",35.45,139.63,"kiwi"),
+            ("jk1lot","JK1LOT","日本东京","Tokyo, Japan","http://jk1lot.ham-radio-op.net:8073",35.54,139.46,"kiwi"),
+            ("jf0fum","JF0FUM","日本长野","Nagano, Japan","http://jf0fumkiwi.ddns.net:8073",36.303892,137.90581,"kiwi"),
+            ("vnswl","VN/SWL","越南河内","Hanoi, Vietnam","http://1.54.217.161:8073",21.03749,105.812904,"kiwi"),
+            ("la6lu","LA6LU","泰国七岩","Cha-Am, Thailand","http://la6lukiwisdrth.ddns.net:8073",12.79,99.97,"kiwi"),
+            ("dx6ran","DX6RAN","菲律宾","Philippines","http://rick-kiwi.ddns.net:8073",10.723528,122.97332,"kiwi"),
+            ("yg1aig","YG1AIG","印尼万隆","Bandung, Indonesia","http://ptlen.proxy.kiwisdr.com:8073",-6.97,107.55,"kiwi"),
+            ("vu2cpl","VU2CPL","印度班加罗尔","Bangalore, India","http://103.203.39.165:8073",13.187169,77.622421,"kiwi"),
+            ("vu24dx","VU24DX","印度科泽科德","Kozhikode, India","http://117.232.163.43:8073",11.33224,75.744476,"kiwi"),
+            ("vk3tlw","VK3TLW","澳大利亚墨尔本","Melbourne, Australia","http://kiwisdr.vk3tlw.net:8073",-37.853689,145.132825,"kiwi"),
+            ("vk1cm","VK1CM","澳大利亚堪培拉","Canberra, Australia","http://125.63.23.164:8073",-35.38,149.11,"kiwi"),
+            ("utwente","UTwente","荷兰恩斯赫德","Enschede, Netherlands","http://websdr.ewi.utwente.nl:8901",52.22,6.88,"websdr"),
           ]
-          out = {"updated": datetime.datetime.now(datetime.timezone.utc).isoformat(), "receivers": {}}
-          for rid, url in receivers:
+          def dist(lat, lon):
+              R=6371.0; p1=math.radians(REF[0]); p2=math.radians(lat)
+              dp=math.radians(lat-REF[0]); dl=math.radians(lon-REF[1])
+              a=math.sin(dp/2)**2+math.cos(p1)*math.cos(p2)*math.sin(dl/2)**2
+              return round(2*R*math.asin(math.sqrt(a)))
+          def check(r):
+              rid,name,lzh,len_,base,lat,lon,kind = r
+              item = {"id":rid,"name":name,"loc_zh":lzh,"loc_en":len_,"dist_km":dist(lat,lon),
+                      "listen_url": base + ("/?tune=14270usb" if kind=="websdr" else "/?f=14270usb"),
+                      "online": False}
               try:
-                  txt = urllib.request.urlopen(url, timeout=10).read().decode('utf-8', 'ignore')
-                  kv = dict(l.split('=', 1) for l in txt.splitlines() if '=' in l)
-                  out["receivers"][rid] = {"online": kv.get("offline") == "no", "users": int(kv.get("users", 0)), "users_max": int(kv.get("users_max", 0))}
+                  if kind=="websdr":
+                      urllib.request.urlopen(base+"/", timeout=10)
+                      item["online"] = True
+                  else:
+                      txt = urllib.request.urlopen(base+"/status", timeout=10).read().decode('utf-8','ignore')
+                      kv = dict(l.split('=',1) for l in txt.splitlines() if '=' in l)
+                      item["online"] = kv.get("offline")=="no"
+                      item["users"] = int(kv.get("users",0)); item["users_max"] = int(kv.get("users_max",0))
               except Exception:
-                  out["receivers"][rid] = {"online": False}
-          try:
-              urllib.request.urlopen("http://websdr.ewi.utwente.nl:8901/", timeout=10)
-              out["receivers"]["utwente"] = {"online": True}
-          except Exception:
-              out["receivers"]["utwente"] = {"online": False}
-          open("status.json", "w").write(json.dumps(out, ensure_ascii=False, indent=1))
+                  pass
+              return item
+          with concurrent.futures.ThreadPoolExecutor(12) as ex:
+              recs = list(ex.map(check, POOL))
+          recs.sort(key=lambda x: x["dist_km"])
+          out = {"updated": datetime.datetime.now(datetime.timezone.utc).isoformat(), "receivers": recs}
+          open("status.json","w").write(json.dumps(out, ensure_ascii=False, indent=1))
           PY
       - name: Commit status
         run: |
