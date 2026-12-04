@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T18:22:51.152221+00:00",
+ "updated": "2026-12-04T09:46:21.118363+00:00",
  "receivers": [
   {
    "id": "vr2bg",
@@ -8,7 +8,9 @@
    "loc_en": "Hong Kong",
    "dist_km": 665,
    "listen_url": "http://vr2bg.proxy.kiwisdr.com:8073/?f=14270usb",
-   "online": false
+   "online": true,
+   "users": 8,
+   "users_max": 8
   },
   {
    "id": "feline",
@@ -17,7 +19,9 @@
    "loc_en": "Hong Kong",
    "dist_km": 676,
    "listen_url": "http://felineyogi.ydns.eu:8073/?f=14270usb",
-   "online": false
+   "online": true,
+   "users": 5,
+   "users_max": 8
   },
   {
    "id": "bm2kvv2",
@@ -26,7 +30,9 @@
    "loc_en": "Zhubei, Taiwan",
    "dist_km": 873,
    "listen_url": "http://jplin53c.proxy.kiwisdr.com:8073/?f=14270usb",
-   "online": false
+   "online": true,
+   "users": 8,
+   "users_max": 8
   },
   {
    "id": "bv3un",
@@ -35,7 +41,9 @@
    "loc_en": "Taoyuan, Taiwan",
    "dist_km": 909,
    "listen_url": "http://bv3un.ddns.net:8074/?f=14270usb",
-   "online": false
+   "online": true,
+   "users": 8,
+   "users_max": 8
   },
   {
    "id": "bm2kvv4",
@@ -44,7 +52,9 @@
    "loc_en": "New Taipei, Taiwan",
    "dist_km": 911,
    "listen_url": "http://jplin53b.proxy.kiwisdr.com:8073/?f=14270usb",
-   "online": false
+   "online": true,
+   "users": 7,
+   "users_max": 8
   },
   {
    "id": "bm2kvv3",
@@ -53,7 +63,9 @@
    "loc_en": "Jiufen, Taiwan",
    "dist_km": 948,
    "listen_url": "http://jplin53z.proxy.kiwisdr.com:8073/?f=14270usb",
-   "online": false
+   "online": true,
+   "users": 8,
+   "users_max": 8
   },
   {
    "id": "bm7gup",
@@ -62,7 +74,9 @@
    "loc_en": "Kaohsiung, Taiwan",
    "dist_km": 962,
    "listen_url": "http://bm7gup.ddns.net:8074/?f=14270usb",
-   "online": false
+   "online": true,
+   "users": 8,
+   "users_max": 8
   },
   {
    "id": "bv7ya",
@@ -91,7 +105,9 @@
    "loc_en": "Pingtung, Taiwan",
    "dist_km": 976,
    "listen_url": "http://bv7au.ddns.net:8073/?f=14270usb",
-   "online": false
+   "online": true,
+   "users": 8,
+   "users_max": 8
   },
   {
    "id": "bv7au2",
@@ -100,7 +116,9 @@
    "loc_en": "Pingtung, Taiwan",
    "dist_km": 976,
    "listen_url": "http://bv7au.ddns.net:8074/?f=14270usb",
-   "online": false
+   "online": true,
+   "users": 7,
+   "users_max": 8
   },
   {
    "id": "vnswl",
@@ -118,7 +136,9 @@
    "loc_en": "Cha-Am, Thailand",
    "dist_km": 2181,
    "listen_url": "http://la6lukiwisdrth.ddns.net:8073/?f=14270usb",
-   "online": false
+   "online": true,
+   "users": 3,
+   "users_max": 8
   },
   {
    "id": "dx6ran",
@@ -127,7 +147,9 @@
    "loc_en": "Philippines",
    "dist_km": 2210,
    "listen_url": "http://rick-kiwi.ddns.net:8073/?f=14270usb",
-   "online": false
+   "online": true,
+   "users": 5,
+   "users_max": 7
   },
   {
    "id": "jf0fum",
@@ -136,7 +158,9 @@
    "loc_en": "Nagano, Japan",
    "dist_km": 2504,
    "listen_url": "http://jf0fumkiwi.ddns.net:8073/?f=14270usb",
-   "online": false
+   "online": true,
+   "users": 4,
+   "users_max": 4
   },
   {
    "id": "jk1lot",
@@ -145,7 +169,9 @@
    "loc_en": "Tokyo, Japan",
    "dist_km": 2623,
    "listen_url": "http://jk1lot.ham-radio-op.net:8073/?f=14270usb",
-   "online": false
+   "online": true,
+   "users": 0,
+   "users_max": 8
   },
   {
    "id": "jj1lib",
@@ -154,7 +180,9 @@
    "loc_en": "Yokohama, Japan",
    "dist_km": 2636,
    "listen_url": "http://59.129.216.68:8073/?f=14270usb",
-   "online": false
+   "online": true,
+   "users": 3,
+   "users_max": 8
   },
   {
    "id": "yg1aig",
@@ -163,7 +191,9 @@
    "loc_en": "Bandung, Indonesia",
    "dist_km": 3957,
    "listen_url": "http://ptlen.proxy.kiwisdr.com:8073/?f=14270usb",
-   "online": false
+   "online": true,
+   "users": 7,
+   "users_max": 8
   },
   {
    "id": "vu2cpl",
@@ -193,7 +223,7 @@
    "dist_km": 8026,
    "listen_url": "http://125.63.23.164:8073/?f=14270usb",
    "online": true,
-   "users": 5,
+   "users": 6,
    "users_max": 8
   },
   {
@@ -203,7 +233,9 @@
    "loc_en": "Melbourne, Australia",
    "dist_km": 8077,
    "listen_url": "http://kiwisdr.vk3tlw.net:8073/?f=14270usb",
-   "online": false
+   "online": true,
+   "users": 0,
+   "users_max": 8
   },
   {
    "id": "utwente",
