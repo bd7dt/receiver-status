@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T15:58:08.752063+00:00",
+ "updated": "2026-12-08T04:52:12.867087+00:00",
  "receivers": [
   {
    "id": "vr2bg",
@@ -81,7 +81,7 @@
    "dist_km": 972,
    "listen_url": "http://bv7au.ddns.net:8075/?f=14270usb",
    "online": true,
-   "users": 1,
+   "users": 8,
    "users_max": 8
   },
   {
@@ -173,7 +173,7 @@
    "dist_km": 4016,
    "listen_url": "http://103.203.39.165:8073/?f=14270usb",
    "online": true,
-   "users": 2,
+   "users": 3,
    "users_max": 20
   },
   {
@@ -193,7 +193,7 @@
    "dist_km": 8026,
    "listen_url": "http://125.63.23.164:8073/?f=14270usb",
    "online": true,
-   "users": 4,
+   "users": 2,
    "users_max": 8
   },
   {
