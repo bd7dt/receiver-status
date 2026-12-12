@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T10:47:26.331396+00:00",
+ "updated": "2026-12-12T03:56:19.186945+00:00",
  "receivers": [
   {
    "id": "vr2bg",
@@ -20,7 +20,7 @@
    "dist_km": 676,
    "listen_url": "http://felineyogi.ydns.eu:8073/?f=14270usb",
    "online": true,
-   "users": 3,
+   "users": 5,
    "users_max": 8
   },
   {
@@ -85,9 +85,7 @@
    "loc_en": "Kaohsiung, Taiwan",
    "dist_km": 965,
    "listen_url": "http://bm7gup77.ddns.net:8073/?f=14270usb",
-   "online": true,
-   "users": 8,
-   "users_max": 8
+   "online": false
   },
   {
    "id": "bv7au3",
@@ -119,7 +117,7 @@
    "dist_km": 976,
    "listen_url": "http://bv7au.ddns.net:8074/?f=14270usb",
    "online": true,
-   "users": 7,
+   "users": 8,
    "users_max": 8
   },
   {
@@ -139,7 +137,7 @@
    "dist_km": 2181,
    "listen_url": "http://la6lukiwisdrth.ddns.net:8073/?f=14270usb",
    "online": true,
-   "users": 2,
+   "users": 3,
    "users_max": 8
   },
   {
@@ -150,7 +148,7 @@
    "dist_km": 2210,
    "listen_url": "http://rick-kiwi.ddns.net:8073/?f=14270usb",
    "online": true,
-   "users": 6,
+   "users": 4,
    "users_max": 7
   },
   {
@@ -172,7 +170,7 @@
    "dist_km": 2623,
    "listen_url": "http://jk1lot.ham-radio-op.net:8073/?f=14270usb",
    "online": true,
-   "users": 2,
+   "users": 1,
    "users_max": 8
   },
   {
@@ -183,7 +181,7 @@
    "dist_km": 2636,
    "listen_url": "http://59.129.216.68:8073/?f=14270usb",
    "online": true,
-   "users": 7,
+   "users": 5,
    "users_max": 8
   },
   {
@@ -193,9 +191,7 @@
    "loc_en": "Bandung, Indonesia",
    "dist_km": 3957,
    "listen_url": "http://ptlen.proxy.kiwisdr.com:8073/?f=14270usb",
-   "online": true,
-   "users": 8,
-   "users_max": 8
+   "online": false
   },
   {
    "id": "vu2cpl",
@@ -225,7 +221,7 @@
    "dist_km": 8026,
    "listen_url": "http://125.63.23.164:8073/?f=14270usb",
    "online": true,
-   "users": 6,
+   "users": 3,
    "users_max": 8
   },
   {
@@ -236,7 +232,7 @@
    "dist_km": 8077,
    "listen_url": "http://kiwisdr.vk3tlw.net:8073/?f=14270usb",
    "online": true,
-   "users": 1,
+   "users": 0,
    "users_max": 8
   },
   {
