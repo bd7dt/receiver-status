@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T16:20:25.206912+00:00",
+ "updated": "2026-12-20T20:14:05.165147+00:00",
  "receivers": [
   {
    "id": "vr2bg",
@@ -20,7 +20,7 @@
    "dist_km": 676,
    "listen_url": "http://felineyogi.ydns.eu:8073/?f=14270usb",
    "online": true,
-   "users": 2,
+   "users": 3,
    "users_max": 8
   },
   {
@@ -53,7 +53,7 @@
    "dist_km": 911,
    "listen_url": "http://jplin53b.proxy.kiwisdr.com:8073/?f=14270usb",
    "online": true,
-   "users": 8,
+   "users": 4,
    "users_max": 8
   },
   {
@@ -64,7 +64,7 @@
    "dist_km": 948,
    "listen_url": "http://jplin53z.proxy.kiwisdr.com:8073/?f=14270usb",
    "online": true,
-   "users": 8,
+   "users": 6,
    "users_max": 8
   },
   {
@@ -95,7 +95,7 @@
    "dist_km": 972,
    "listen_url": "http://bv7au.ddns.net:8075/?f=14270usb",
    "online": true,
-   "users": 8,
+   "users": 1,
    "users_max": 8
   },
   {
@@ -117,7 +117,7 @@
    "dist_km": 976,
    "listen_url": "http://bv7au.ddns.net:8074/?f=14270usb",
    "online": true,
-   "users": 8,
+   "users": 2,
    "users_max": 8
   },
   {
@@ -137,7 +137,7 @@
    "dist_km": 2181,
    "listen_url": "http://la6lukiwisdrth.ddns.net:8073/?f=14270usb",
    "online": true,
-   "users": 8,
+   "users": 5,
    "users_max": 8
   },
   {
@@ -191,9 +191,7 @@
    "loc_en": "Bandung, Indonesia",
    "dist_km": 3957,
    "listen_url": "http://ptlen.proxy.kiwisdr.com:8073/?f=14270usb",
-   "online": true,
-   "users": 1,
-   "users_max": 8
+   "online": false
   },
   {
    "id": "vu2cpl",
@@ -203,7 +201,7 @@
    "dist_km": 4016,
    "listen_url": "http://103.203.39.165:8073/?f=14270usb",
    "online": true,
-   "users": 5,
+   "users": 0,
    "users_max": 20
   },
   {
