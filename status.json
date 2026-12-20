@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T22:06:10.431570+00:00",
+ "updated": "2026-12-20T00:55:42.419174+00:00",
  "receivers": [
   {
    "id": "vr2bg",
@@ -20,7 +20,7 @@
    "dist_km": 676,
    "listen_url": "http://felineyogi.ydns.eu:8073/?f=14270usb",
    "online": true,
-   "users": 3,
+   "users": 2,
    "users_max": 8
   },
   {
@@ -53,7 +53,7 @@
    "dist_km": 911,
    "listen_url": "http://jplin53b.proxy.kiwisdr.com:8073/?f=14270usb",
    "online": true,
-   "users": 8,
+   "users": 7,
    "users_max": 8
   },
   {
@@ -119,7 +119,7 @@
    "dist_km": 976,
    "listen_url": "http://bv7au.ddns.net:8074/?f=14270usb",
    "online": true,
-   "users": 8,
+   "users": 7,
    "users_max": 8
   },
   {
@@ -139,7 +139,7 @@
    "dist_km": 2181,
    "listen_url": "http://la6lukiwisdrth.ddns.net:8073/?f=14270usb",
    "online": true,
-   "users": 5,
+   "users": 7,
    "users_max": 8
   },
   {
@@ -150,7 +150,7 @@
    "dist_km": 2210,
    "listen_url": "http://rick-kiwi.ddns.net:8073/?f=14270usb",
    "online": true,
-   "users": 1,
+   "users": 2,
    "users_max": 7
   },
   {
@@ -172,7 +172,7 @@
    "dist_km": 2623,
    "listen_url": "http://jk1lot.ham-radio-op.net:8073/?f=14270usb",
    "online": true,
-   "users": 0,
+   "users": 2,
    "users_max": 8
   },
   {
@@ -203,7 +203,7 @@
    "dist_km": 4016,
    "listen_url": "http://103.203.39.165:8073/?f=14270usb",
    "online": true,
-   "users": 1,
+   "users": 4,
    "users_max": 20
   },
   {
@@ -223,7 +223,7 @@
    "dist_km": 8026,
    "listen_url": "http://125.63.23.164:8073/?f=14270usb",
    "online": true,
-   "users": 5,
+   "users": 8,
    "users_max": 8
   },
   {
@@ -234,7 +234,7 @@
    "dist_km": 8077,
    "listen_url": "http://kiwisdr.vk3tlw.net:8073/?f=14270usb",
    "online": true,
-   "users": 1,
+   "users": 0,
    "users_max": 8
   },
   {
