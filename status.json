@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T02:40:57.822980+00:00",
+ "updated": "2026-12-21T09:41:47.407284+00:00",
  "receivers": [
   {
    "id": "vr2bg",
@@ -20,7 +20,7 @@
    "dist_km": 676,
    "listen_url": "http://felineyogi.ydns.eu:8073/?f=14270usb",
    "online": true,
-   "users": 2,
+   "users": 7,
    "users_max": 8
   },
   {
@@ -139,7 +139,7 @@
    "dist_km": 2181,
    "listen_url": "http://la6lukiwisdrth.ddns.net:8073/?f=14270usb",
    "online": true,
-   "users": 4,
+   "users": 5,
    "users_max": 8
   },
   {
@@ -150,7 +150,7 @@
    "dist_km": 2210,
    "listen_url": "http://rick-kiwi.ddns.net:8073/?f=14270usb",
    "online": true,
-   "users": 4,
+   "users": 3,
    "users_max": 7
   },
   {
@@ -203,7 +203,7 @@
    "dist_km": 4016,
    "listen_url": "http://103.203.39.165:8073/?f=14270usb",
    "online": true,
-   "users": 4,
+   "users": 3,
    "users_max": 20
   },
   {
@@ -223,7 +223,7 @@
    "dist_km": 8026,
    "listen_url": "http://125.63.23.164:8073/?f=14270usb",
    "online": true,
-   "users": 3,
+   "users": 7,
    "users_max": 8
   },
   {
