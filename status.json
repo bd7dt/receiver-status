@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T19:28:53.731072+00:00",
+ "updated": "2026-12-22T01:46:08.328947+00:00",
  "receivers": [
   {
    "id": "vr2bg",
@@ -85,9 +85,7 @@
    "loc_en": "Kaohsiung, Taiwan",
    "dist_km": 965,
    "listen_url": "http://bm7gup77.ddns.net:8073/?f=14270usb",
-   "online": true,
-   "users": 8,
-   "users_max": 8
+   "online": false
   },
   {
    "id": "bv7au3",
@@ -139,7 +137,7 @@
    "dist_km": 2181,
    "listen_url": "http://la6lukiwisdrth.ddns.net:8073/?f=14270usb",
    "online": true,
-   "users": 4,
+   "users": 3,
    "users_max": 8
   },
   {
@@ -150,7 +148,7 @@
    "dist_km": 2210,
    "listen_url": "http://rick-kiwi.ddns.net:8073/?f=14270usb",
    "online": true,
-   "users": 1,
+   "users": 4,
    "users_max": 7
   },
   {
@@ -172,7 +170,7 @@
    "dist_km": 2623,
    "listen_url": "http://jk1lot.ham-radio-op.net:8073/?f=14270usb",
    "online": true,
-   "users": 0,
+   "users": 3,
    "users_max": 8
   },
   {
@@ -183,7 +181,7 @@
    "dist_km": 2636,
    "listen_url": "http://59.129.216.68:8073/?f=14270usb",
    "online": true,
-   "users": 3,
+   "users": 4,
    "users_max": 8
   },
   {
@@ -203,7 +201,7 @@
    "dist_km": 4016,
    "listen_url": "http://103.203.39.165:8073/?f=14270usb",
    "online": true,
-   "users": 1,
+   "users": 0,
    "users_max": 20
   },
   {
