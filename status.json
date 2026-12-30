@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T01:26:59.008149+00:00",
+ "updated": "2026-12-30T08:20:20.879954+00:00",
  "receivers": [
   {
    "id": "vr2bg",
@@ -20,7 +20,7 @@
    "dist_km": 676,
    "listen_url": "http://felineyogi.ydns.eu:8073/?f=14270usb",
    "online": true,
-   "users": 6,
+   "users": 7,
    "users_max": 8
   },
   {
@@ -30,7 +30,9 @@
    "loc_en": "Zhubei, Taiwan",
    "dist_km": 873,
    "listen_url": "http://jplin53c.proxy.kiwisdr.com:8073/?f=14270usb",
-   "online": false
+   "online": true,
+   "users": 7,
+   "users_max": 8
   },
   {
    "id": "bv3un",
@@ -135,7 +137,7 @@
    "dist_km": 2181,
    "listen_url": "http://la6lukiwisdrth.ddns.net:8073/?f=14270usb",
    "online": true,
-   "users": 5,
+   "users": 6,
    "users_max": 8
   },
   {
@@ -146,7 +148,7 @@
    "dist_km": 2210,
    "listen_url": "http://rick-kiwi.ddns.net:8073/?f=14270usb",
    "online": true,
-   "users": 6,
+   "users": 4,
    "users_max": 7
   },
   {
@@ -168,7 +170,7 @@
    "dist_km": 2623,
    "listen_url": "http://jk1lot.ham-radio-op.net:8073/?f=14270usb",
    "online": true,
-   "users": 5,
+   "users": 3,
    "users_max": 8
   },
   {
@@ -179,7 +181,7 @@
    "dist_km": 2636,
    "listen_url": "http://59.129.216.68:8073/?f=14270usb",
    "online": true,
-   "users": 4,
+   "users": 5,
    "users_max": 8
   },
   {
@@ -189,7 +191,9 @@
    "loc_en": "Bandung, Indonesia",
    "dist_km": 3957,
    "listen_url": "http://ptlen.proxy.kiwisdr.com:8073/?f=14270usb",
-   "online": false
+   "online": true,
+   "users": 4,
+   "users_max": 8
   },
   {
    "id": "vu2cpl",
@@ -199,7 +203,7 @@
    "dist_km": 4016,
    "listen_url": "http://103.203.39.165:8073/?f=14270usb",
    "online": true,
-   "users": 8,
+   "users": 2,
    "users_max": 20
   },
   {
@@ -219,7 +223,7 @@
    "dist_km": 8026,
    "listen_url": "http://125.63.23.164:8073/?f=14270usb",
    "online": true,
-   "users": 7,
+   "users": 5,
    "users_max": 8
   },
   {
