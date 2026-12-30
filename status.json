@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T16:23:35.001019+00:00",
+ "updated": "2026-12-30T22:18:44.231563+00:00",
  "receivers": [
   {
    "id": "vr2bg",
@@ -173,7 +173,7 @@
    "dist_km": 4016,
    "listen_url": "http://103.203.39.165:8073/?f=14270usb",
    "online": true,
-   "users": 8,
+   "users": 12,
    "users_max": 20
   },
   {
@@ -193,7 +193,7 @@
    "dist_km": 8026,
    "listen_url": "http://125.63.23.164:8073/?f=14270usb",
    "online": true,
-   "users": 6,
+   "users": 5,
    "users_max": 8
   },
   {
